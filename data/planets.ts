@@ -13,6 +13,24 @@ export type Planet = {
   imagePath: string;
 };
 
+export const planetInfo = [
+  {
+    label: "Galaxy",
+    value: "Milky Way",
+  },
+  {
+    label: "Diameter",
+    value: "1,392,684 km",
+  },
+  {
+    label: "Length of Day",
+    value: "---",
+  },
+  {
+    label: "Average Temperature",
+    value: "6000 Kelvin",
+  }
+]
 export const planets: Planet[] = [
   {
     id: "mercury",
@@ -134,3 +152,19 @@ export const navigationPlanets = planets.filter((p) => p.id !== "sun");
 
 // Get Earth as default selected planet
 export const defaultPlanet = getPlanetById("earth")!;
+
+/** Previous / next in `navigationPlanets` (wraps). Falls back to Earth if `active` is not in the list. */
+export function getAdjacentNavigationPlanets(active: Planet): {
+  prev: Planet;
+  next: Planet;
+} {
+  const list = navigationPlanets;
+  let i = list.findIndex((p) => p.id === active.id);
+  if (i < 0) {
+    i = list.findIndex((p) => p.id === defaultPlanet.id);
+    if (i < 0) i = 0;
+  }
+  const prev = list[(i - 1 + list.length) % list.length];
+  const next = list[(i + 1) % list.length];
+  return { prev, next };
+}
