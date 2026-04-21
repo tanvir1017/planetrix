@@ -24,6 +24,7 @@ export default function PlanetDisplay({ planet }: PlanetDisplayProps) {
       key={planet.id}
     >
       <motion.div
+        key={planet.id}
         className="relative"
         style={{ width: displaySize, height: displaySize }}
         {...slowRotate}

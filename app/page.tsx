@@ -13,7 +13,7 @@ export default function Home() {
 
   return (
     <main
-      className="relative h-screen w-full overflow-hidden bg-gradient-to-br from-[--background-dark] via-[--background] to-[--background-light]"
+      className="relative h-screen w-full overflow-hidden bg-linear-to-br from-[--background-dark] via-[--background] to-[--background-light]"
       {...swipeHandlers}
       style={{ touchAction: "pan-y" }}
     >

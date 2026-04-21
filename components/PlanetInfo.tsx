@@ -11,7 +11,7 @@ interface PlanetInfoProps {
 export default function PlanetInfo({ planet }: PlanetInfoProps) {
   return (
     <motion.div
-      className="absolute bottom-24 left-0 right-0 w-full rounded-lg border border-white/10 bg-gradient-to-br from-[rgba(26,31,58,0.95)] to-[rgba(10,14,39,0.95)] p-6 shadow-2xl backdrop-blur-md md:bottom-auto md:left-auto md:right-0 md:top-1/2 md:w-96 md:-translate-y-1/2 md:rounded-2xl md:p-8"
+      className="absolute bottom-24 left-0 right-0 w-full rounded-lg border border-white/10 bg-linear-to-br from-[rgba(26,31,58,0.95)] to-[rgba(10,14,39,0.95)] p-6 shadow-2xl backdrop-blur-md md:bottom-auto md:left-auto md:right-0 md:top-1/2 md:w-96 md:-translate-y-1/2 md:rounded-2xl md:p-8"
       {...infoPanelTransition}
       key={planet.id}
     >
@@ -78,7 +78,7 @@ export default function PlanetInfo({ planet }: PlanetInfoProps) {
       </div>
 
       {/* Decorative line */}
-      <div className="h-px bg-gradient-to-r from-white/10 via-white/20 to-white/10" />
+      <div className="h-px bg-linear-to-r from-white/10 via-white/20 to-white/10" />
     </motion.div>
   );
 }
