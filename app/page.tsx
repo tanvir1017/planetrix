@@ -3,7 +3,6 @@
 import Background from "@/components/Background";
 import Logo from "@/components/Logo";
 import Navigation from "@/components/Navigation";
-import OrbitRing from "@/components/OrbitRing";
 import PlanetDisplay from "@/components/PlanetDisplay";
 import PlanetInfo from "@/components/PlanetInfo";
 import { getAdjacentNavigationPlanets, planetInfo } from "@/data/planets";
